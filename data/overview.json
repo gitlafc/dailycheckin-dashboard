@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T10:03:55.973Z",
-  "day": "2026-12-05",
+  "generated_at": "2026-12-06T09:47:02.889Z",
+  "day": "2026-12-06",
   "signed": 2,
   "missed": 3,
   "total": 5,
@@ -25,49 +25,49 @@
   ],
   "rewards": [
     {
-      "reward": "甜甜花酿鸡 ×3",
+      "reward": "冒险家的经验 ×2",
       "category": "",
       "emoji": "🎁",
       "platform": "米游社",
       "account": "原神 - 星流",
       "source": "official",
-      "icon": "https://webstatic.mihoyo.com/upload/event/2021/07/29/a652b63445933e75ad1cb996c64e7ecc_9016316787307898667.png"
+      "icon": "https://webstatic.mihoyo.com/upload/event/2020/09/29/01ba12730bd86c8858c1e2d86c7d150d_1448304511922419521.png"
     },
     {
-      "reward": "罐装快乐水 ×1",
+      "reward": "星琼 ×20",
       "category": "",
       "emoji": "🎁",
       "platform": "米游社",
       "account": "星铁 - siin",
       "source": "official",
-      "icon": "https://webstatic.mihoyo.com/upload/event/2023/03/28/4aa31979af47b9f4dab8d5627f5fa8ed_5696826343029659701.png"
+      "icon": "https://webstatic.mihoyo.com/upload/event/2023/03/28/77cb5426637574ba524ac458fa963da0_8938800417123864478.png"
     }
   ],
   "history": [
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "米游社",
       "game": "starrail",
       "game_name": "崩坏：星穹铁道",
       "status": "success",
       "message": "「Siin」(110674507) 签到成功",
-      "reward": "罐装快乐水 ×1",
+      "reward": "星琼 ×20",
       "account": "星铁 - siin",
-      "icon_url": "https://webstatic.mihoyo.com/upload/event/2023/03/28/4aa31979af47b9f4dab8d5627f5fa8ed_5696826343029659701.png"
+      "icon_url": "https://webstatic.mihoyo.com/upload/event/2023/03/28/77cb5426637574ba524ac458fa963da0_8938800417123864478.png"
     },
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "米游社",
       "game": "genshin",
       "game_name": "原神",
       "status": "success",
       "message": "「星流」(127540259) 签到成功",
-      "reward": "甜甜花酿鸡 ×3",
+      "reward": "冒险家的经验 ×2",
       "account": "原神 - 星流",
-      "icon_url": "https://webstatic.mihoyo.com/upload/event/2021/07/29/a652b63445933e75ad1cb996c64e7ecc_9016316787307898667.png"
+      "icon_url": "https://webstatic.mihoyo.com/upload/event/2020/09/29/01ba12730bd86c8858c1e2d86c7d150d_1448304511922419521.png"
     },
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "库街区",
       "game": "forum",
       "game_name": "库街区社区",
@@ -78,7 +78,7 @@
       "icon_url": ""
     },
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "库街区",
       "game": "pgr",
       "game_name": "战双帕弥什",
@@ -89,7 +89,7 @@
       "icon_url": ""
     },
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "库街区",
       "game": "wuwa",
       "game_name": "鸣潮",
@@ -100,7 +100,7 @@
       "icon_url": ""
     },
     {
-      "ts": "2026-12-05T10:03:54",
+      "ts": "2026-12-06T09:46:58",
       "platform": "库街区",
       "game": "-",
       "game_name": "-",
@@ -120,10 +120,10 @@
     0,
     40
   ],
-  "log": "10:03:23 INFO 开始平台 kuro\n10:03:28 WARNING 库街区 token 仍不可用：请在浏览器登录 www.kurobbs.com 后点击「同步浏览器」，或手动更新 token（过期后服务端不接受 refresh）\n10:03:33 INFO [信息] -: token 有效 · userId=18747568 · 签发 2026-10-01 23:18\n10:03:33 INFO [过期] 鸣潮: 登录已过期，请重新登录\n10:03:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n10:03:33 INFO [过期] 战双帕弥什: 登录已过期，请重新登录\n10:03:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n10:03:33 INFO [过期] 库街区社区: 登录已过期，请重新登录\n10:03:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n10:03:33 INFO 开始平台 mihoyo\n10:03:54 INFO [成功] 原神 - 星流 · 原神: 「星流」(127540259) 签到成功 · 甜甜花酿鸡 ×3\n10:03:54 INFO [成功] 星铁 - siin · 崩坏：星穹铁道: 「Siin」(110674507) 签到成功 · 罐装快乐水 ×1\n10:03:54 INFO ── 今日奖品 ──\n10:03:54 INFO   原神 - 星流 · 原神（签到）→ 甜甜花酿鸡 ×3\n10:03:54 INFO   星铁 - siin · 崩坏：星穹铁道（签到）→ 罐装快乐水 ×1\n10:03:54 INFO 已写入历史 /home/runner/work/DailyCheckin/DailyCheckin/data/history.jsonl（6 条）\n10:03:54 INFO 通知[reward/windows] 签到完成 · 成功 2 失败 3 — 奖品: 甜甜花酿鸡 ×3；罐装快乐水 ×1 | 失败: 鸣潮 登录已过期，请重新登录；战双帕弥什 登录已过期，请重新登录\n10:03:54 INFO 通知结果: Windows 通知失败（已记日志）\n",
+  "log": "09:46:25 INFO 开始平台 kuro\n09:46:29 WARNING 库街区 token 仍不可用：请在浏览器登录 www.kurobbs.com 后点击「同步浏览器」，或手动更新 token（过期后服务端不接受 refresh）\n09:46:33 INFO [信息] -: token 有效 · userId=18747568 · 签发 2026-10-01 23:18\n09:46:33 INFO [过期] 鸣潮: 登录已过期，请重新登录\n09:46:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n09:46:33 INFO [过期] 战双帕弥什: 登录已过期，请重新登录\n09:46:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n09:46:33 INFO [过期] 库街区社区: 登录已过期，请重新登录\n09:46:33 INFO     ↳ 建议：登录态已过期：请到对应平台重新登录并复制 Cookie/Token\n09:46:33 INFO 开始平台 mihoyo\n09:46:58 INFO [成功] 原神 - 星流 · 原神: 「星流」(127540259) 签到成功 · 冒险家的经验 ×2\n09:46:58 INFO [成功] 星铁 - siin · 崩坏：星穹铁道: 「Siin」(110674507) 签到成功 · 星琼 ×20\n09:46:58 INFO ── 今日奖品 ──\n09:46:58 INFO   原神 - 星流 · 原神（签到）→ 冒险家的经验 ×2\n09:46:58 INFO   星铁 - siin · 崩坏：星穹铁道（签到）→ 星琼 ×20\n09:46:58 INFO 已写入历史 /home/runner/work/DailyCheckin/DailyCheckin/data/history.jsonl（6 条）\n09:46:58 INFO 通知[reward/windows] 签到完成 · 成功 2 失败 3 — 奖品: 冒险家的经验 ×2；星琼 ×20 | 失败: 鸣潮 登录已过期，请重新登录；战双帕弥什 登录已过期，请重新登录\n09:46:58 INFO 通知结果: Windows 通知失败（已记日志）\n",
   "token": {
     "kuro_status": "soon",
-    "kuro_detail": "userId=18747568 · 20771691.8天前签发（较旧）"
+    "kuro_detail": "userId=18747568 · 20772680.0天前签发（较旧）"
   },
   "note": "Auto-generated by DailyCheckin CI. No credentials included."
 }
