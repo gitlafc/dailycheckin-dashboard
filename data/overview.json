@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:09:57.842Z",
-  "day": "2026-12-30",
+  "generated_at": "2026-12-31T08:53:54.727Z",
+  "day": "2026-12-31",
   "signed": 5,
   "missed": 0,
   "total": 5,
@@ -25,7 +25,7 @@
   ],
   "rewards": [
     {
-      "reward": "星声",
+      "reward": "高级共鸣促剂",
       "category": "",
       "emoji": "🎁",
       "platform": "库街区",
@@ -34,13 +34,13 @@
       "icon": "https://web-static.kurobbs.com/adminConfig/68/goods_icon/1724125228687.png"
     },
     {
-      "reward": "螺母",
+      "reward": "低级突破材料黑盒",
       "category": "",
       "emoji": "🎁",
       "platform": "库街区",
       "account": "",
       "source": "official",
-      "icon": "https://web-static.kurobbs.com/adminConfig/69/goods_icon/1724125228832.png"
+      "icon": "https://web-static.kurobbs.com/adminConfig/69/goods_icon/1724125426909.png"
     },
     {
       "reward": "摩拉 ×5000",
@@ -52,40 +52,40 @@
       "icon": "https://webstatic.mihoyo.com/upload/event/2020/09/29/65bb84b6cfe567a52495cbd814dc0729_3166173192087337217.png"
     },
     {
-      "reward": "遗失晶块 ×2",
+      "reward": "漫游指南 ×3",
       "category": "",
       "emoji": "🎁",
       "platform": "米游社",
       "account": "星铁 - siin",
       "source": "official",
-      "icon": "https://webstatic.mihoyo.com/upload/event/2023/03/28/40c4661295cacb4f584fd7787375d7ac_5069665151666836262.png"
+      "icon": "https://webstatic.mihoyo.com/upload/event/2023/03/28/508229a94e4fa459651f64c1cd02687a_8151697011353328252.png"
     }
   ],
   "history": [
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "米游社",
       "game": "starrail",
       "game_name": "崩坏：星穹铁道",
-      "status": "already",
-      "message": "「Siin」(110674507) 今天已签到",
-      "reward": "遗失晶块 ×2",
+      "status": "success",
+      "message": "「Siin」(110674507) 签到成功",
+      "reward": "漫游指南 ×3",
       "account": "星铁 - siin",
-      "icon_url": "https://webstatic.mihoyo.com/upload/event/2023/03/28/40c4661295cacb4f584fd7787375d7ac_5069665151666836262.png"
+      "icon_url": "https://webstatic.mihoyo.com/upload/event/2023/03/28/508229a94e4fa459651f64c1cd02687a_8151697011353328252.png"
     },
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "米游社",
       "game": "genshin",
       "game_name": "原神",
-      "status": "already",
-      "message": "「星流」(127540259) 今天已签到",
+      "status": "success",
+      "message": "「星流」(127540259) 签到成功",
       "reward": "摩拉 ×5000",
       "account": "原神 - 星流",
       "icon_url": "https://webstatic.mihoyo.com/upload/event/2020/09/29/65bb84b6cfe567a52495cbd814dc0729_3166173192087337217.png"
     },
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "库街区",
       "game": "forum",
       "game_name": "库街区社区",
@@ -96,29 +96,29 @@
       "icon_url": ""
     },
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "库街区",
       "game": "pgr",
       "game_name": "战双帕弥什",
       "status": "success",
       "message": "请求成功",
-      "reward": "螺母",
+      "reward": "低级突破材料黑盒",
       "account": "",
-      "icon_url": "https://web-static.kurobbs.com/adminConfig/69/goods_icon/1724125228832.png"
+      "icon_url": "https://web-static.kurobbs.com/adminConfig/69/goods_icon/1724125426909.png"
     },
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "库街区",
       "game": "wuwa",
       "game_name": "鸣潮",
       "status": "success",
       "message": "请求成功",
-      "reward": "星声",
+      "reward": "高级共鸣促剂",
       "account": "",
       "icon_url": "https://web-static.kurobbs.com/adminConfig/68/goods_icon/1724125228687.png"
     },
     {
-      "ts": "2026-12-30T15:09:56",
+      "ts": "2026-12-31T08:53:51",
       "platform": "库街区",
       "game": "-",
       "game_name": "-",
@@ -138,10 +138,10 @@
     0,
     100
   ],
-  "log": "15:09:28 INFO 开始平台 kuro\n15:09:43 INFO [信息] -: token 有效 · userId=18747568 · 签发 2026-12-30 22:47\n15:09:43 INFO [成功] 鸣潮: 请求成功 · 星声\n15:09:43 INFO [成功] 战双帕弥什: 请求成功 · 螺母\n15:09:43 INFO [成功] 库街区社区: 请求成功\n15:09:43 INFO 开始平台 mihoyo\n15:09:56 INFO [已签] 原神 - 星流 · 原神: 「星流」(127540259) 今天已签到 · 摩拉 ×5000\n15:09:56 INFO [已签] 星铁 - siin · 崩坏：星穹铁道: 「Siin」(110674507) 今天已签到 · 遗失晶块 ×2\n15:09:56 INFO ── 今日奖品 ──\n15:09:56 INFO   鸣潮（签到）→ 星声\n15:09:56 INFO   战双帕弥什（签到）→ 螺母\n15:09:56 INFO   原神 - 星流 · 原神（已签）→ 摩拉 ×5000\n15:09:56 INFO   星铁 - siin · 崩坏：星穹铁道（已签）→ 遗失晶块 ×2\n15:09:56 INFO 已写入历史 /home/runner/work/DailyCheckin/DailyCheckin/data/history.jsonl（6 条）\n15:09:56 INFO 通知[reward/windows] 签到完成 · 5 项 — 奖品: 星声；螺母；摩拉 ×5000\n15:09:56 INFO 通知结果: Windows 通知失败（已记日志）\n",
+  "log": "08:53:18 INFO 开始平台 kuro\n08:53:29 INFO [信息] -: token 有效 · userId=18747568 · 签发 2026-12-30 22:47\n08:53:29 INFO [成功] 鸣潮: 请求成功 · 高级共鸣促剂\n08:53:29 INFO [成功] 战双帕弥什: 请求成功 · 低级突破材料黑盒\n08:53:29 INFO [成功] 库街区社区: 请求成功\n08:53:29 INFO 开始平台 mihoyo\n08:53:51 INFO [成功] 原神 - 星流 · 原神: 「星流」(127540259) 签到成功 · 摩拉 ×5000\n08:53:51 INFO [成功] 星铁 - siin · 崩坏：星穹铁道: 「Siin」(110674507) 签到成功 · 漫游指南 ×3\n08:53:51 INFO ── 今日奖品 ──\n08:53:51 INFO   鸣潮（签到）→ 高级共鸣促剂\n08:53:51 INFO   战双帕弥什（签到）→ 低级突破材料黑盒\n08:53:51 INFO   原神 - 星流 · 原神（签到）→ 摩拉 ×5000\n08:53:51 INFO   星铁 - siin · 崩坏：星穹铁道（签到）→ 漫游指南 ×3\n08:53:51 INFO 已写入历史 /home/runner/work/DailyCheckin/DailyCheckin/data/history.jsonl（6 条）\n08:53:51 INFO 通知[reward/windows] 签到完成 · 5 项 — 奖品: 高级共鸣促剂；低级突破材料黑盒；摩拉 ×5000\n08:53:51 INFO 通知结果: Windows 通知失败（已记日志）\n",
   "token": {
     "kuro_status": "soon",
-    "kuro_detail": "userId=18747568 · 20796814.3天前签发（较旧）"
+    "kuro_detail": "userId=18747568 · 20797553.2天前签发（较旧）"
   },
   "note": "Auto-generated by DailyCheckin CI. No credentials included."
 }
